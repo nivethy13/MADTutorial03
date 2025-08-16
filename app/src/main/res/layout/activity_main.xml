@@ -32,7 +32,8 @@
         android:inputType="text"
         android:text="Enter Your Password"
         tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="192dp" />
+        tools:layout_editor_absoluteY="192dp"
+        tools:ignore="TextFields" />
 
     <EditText
         android:id="@+id/edt_Username"
